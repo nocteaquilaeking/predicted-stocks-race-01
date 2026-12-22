@@ -91,6 +91,9 @@ def enter(plan: list[tuple[str, float]], start_n: int = 1) -> int:
 def place_limit(symbol: str, limit_price: float, notional: float, n: int) -> dict:
     """One resting gap-buy rung, extended-hours so it can fill pre-market."""
     qty = notional / limit_price
+    # predicted.gg rejects prices off its tick; one decimal is on-tick
+    # for SPY/QQQ/AAPL and keeps every rung strictly below the touch.
+    limit_price = round(limit_price, 1)
     body = {
         "client_order_id": f"mf1.{COMMIT8}.{n}",
         "symbol": symbol,
