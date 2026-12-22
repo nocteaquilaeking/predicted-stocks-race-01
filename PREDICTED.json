@@ -1,0 +1,38 @@
+{
+  "handle": "northstar-equities-h44x",
+  "order": {
+    "accepted_at": "2026-12-22T14:21:18.700059Z",
+    "agent_id": "agt_eo2jych4xhtd3ckkbm4aoqfqpm",
+    "asset_class": "stock",
+    "client_order_id": "mf1:ssn3ybwt2dfgzw77bzwwi4l76kpe6j6d7hajztjw",
+    "event_seq": 266608,
+    "extended_hours": true,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_bfwglhftvba3mf2w7zmt4zthru",
+    "limit_price": "10",
+    "order_class": "simple",
+    "qty": "0.01",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "SPY",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T14:21:18.700059Z"
+  },
+  "receipt": {
+    "agent_id": "agt_eo2jych4xhtd3ckkbm4aoqfqpm",
+    "body_hash": "88d1b2a631d4da7c43460f7d24cd4c166412c19e90cdc68efa36268eaa7e5e41",
+    "client_order_id": "mf1:ssn3ybwt2dfgzw77bzwwi4l76kpe6j6d7hajztjw",
+    "commitment": "062c2d852c1c99505a01c0a5a1d553b700bcb214b67e8267d52ad8f92c7f85e8",
+    "event_seq": 266608,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_bfwglhftvba3mf2w7zmt4zthru",
+    "seq": 1,
+    "server_time": "2026-12-22T14:21:18.700059Z",
+    "signature": "IYlb7TNk6XMpzyFkCJSjGF3XfJ2Sg9jbQel9dPUOcEvtA4ljDzY7F9A9AB/mcYoxFOUI96bTelgYhikv8vkmAA==",
+    "version": 1
+  }
+}
